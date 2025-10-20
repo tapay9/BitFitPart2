@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BitFit Part 1</string>
+    <string name="hours_slept_format">Hours Slept: %.1f</string>
+</resources>
