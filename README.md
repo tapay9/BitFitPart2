@@ -27,7 +27,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-![DEMO](BitFitGifPart2.gif)
+![DEMO](BitFitPart2.gif)
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with Free converter
